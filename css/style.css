@@ -320,6 +320,23 @@ ul { list-style: none; }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
 .footer-note { color: var(--muted); font-size: 0.92rem; }
 
+/* ===== إعداد الطالبات ===== */
+.credits-section { padding-top: 0.5rem; }
+.credits-card {
+  max-width: 760px; margin-inline: auto; padding: clamp(1.8rem, 5vw, 3rem);
+  text-align: center; border-radius: 24px;
+}
+.credits-kicker { color: var(--violet); font-weight: 700; margin-bottom: 0.55rem; }
+.credits-card h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom: 1.5rem; }
+.credits-list {
+  list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem; max-width: 620px; margin-inline: auto; padding: 0;
+}
+.credits-list li {
+  padding: 0.9rem 1rem; border: 1px solid var(--card-border); border-radius: 14px;
+  background: var(--bg-2); font-weight: 700;
+}
+
 /* ===== زر العودة لأعلى ===== */
 .back-to-top {
   position: fixed; bottom: 1.4rem; inset-inline-start: 1.4rem; z-index: 90;
@@ -363,5 +380,6 @@ ul { list-style: none; }
   .slide img { height: 280px; }
   .hero-stats { grid-template-columns: repeat(2, 1fr); padding: 1.2rem; }
   .footer-inner { justify-content: center; text-align: center; }
+  .credits-list { grid-template-columns: 1fr; }
   .split-media img { height: 260px; }
 }
